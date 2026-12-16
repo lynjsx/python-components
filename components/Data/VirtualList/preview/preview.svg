@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0d1117"/>
+  <rect x="28" y="24" width="584" height="312" rx="12" fill="#12161c" stroke="#262e38" stroke-width="1.5"/>
+  <rect x="44" y="38" width="220" height="28" rx="6" fill="#0d1117" stroke="#262e38"/>
+  <text x="56" y="56" fill="#8b949e" font-family="ui-sans-serif,system-ui" font-size="12">Filter 100,000 rows...</text>
+  <rect x="410" y="40" width="186" height="24" rx="12" fill="#10b981" fill-opacity="0.14"/>
+  <text x="424" y="56" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="11">Window 4,120–4,136 / 100k</text>
+  <line x1="28" y1="78" x2="612" y2="78" stroke="#262e38"/>
+  <rect x="594" y="88" width="8" height="236" rx="4" fill="#1a2028"/>
+  <rect x="594" y="138" width="8" height="44" rx="4" fill="#10b981"/>
+  <text x="48" y="108" fill="#8b949e" font-family="ui-monospace,monospace" font-size="12">#4120</text>
+  <text x="120" y="108" fill="#e6edf3" font-family="ui-sans-serif,system-ui" font-size="13">Record #4120 — alpha</text>
+  <rect x="480" y="94" width="56" height="20" rx="6" fill="#10b981" fill-opacity="0.16"/>
+  <text x="492" y="108" fill="#6ee7b7" font-family="ui-sans-serif,system-ui" font-size="11">active</text>
+  <line x1="28" y1="124" x2="586" y2="124" stroke="#1e2530"/>
+  <rect x="30" y="125" width="556" height="44" fill="#10b981" fill-opacity="0.10"/>
+  <text x="48" y="152" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="12">#4121</text>
+  <text x="120" y="152" fill="#ffffff" font-family="ui-sans-serif,system-ui" font-size="13" font-weight="600">Record #4121 — selected row</text>
+  <rect x="480" y="138" width="56" height="20" rx="6" fill="#10b981"/>
+  <text x="490" y="152" fill="#06281e" font-family="ui-sans-serif,system-ui" font-size="11" font-weight="700">picked</text>
+  <line x1="28" y1="170" x2="586" y2="170" stroke="#1e2530"/>
+  <text x="48" y="198" fill="#8b949e" font-family="ui-monospace,monospace" font-size="12">#4122</text>
+  <text x="120" y="198" fill="#e6edf3" font-family="ui-sans-serif,system-ui" font-size="13">Record #4122 — charlie</text>
+  <rect x="480" y="184" width="56" height="20" rx="6" fill="#0ea5e9" fill-opacity="0.16"/>
+  <text x="488" y="198" fill="#7dd3fc" font-family="ui-sans-serif,system-ui" font-size="11">queued</text>
+  <line x1="28" y1="216" x2="586" y2="216" stroke="#1e2530"/>
+  <text x="48" y="244" fill="#8b949e" font-family="ui-monospace,monospace" font-size="12">#4123</text>
+  <text x="120" y="244" fill="#e6edf3" font-family="ui-sans-serif,system-ui" font-size="13">Record #4123 — delta</text>
+  <rect x="480" y="230" width="56" height="20" rx="6" fill="#10b981" fill-opacity="0.16"/>
+  <text x="492" y="244" fill="#6ee7b7" font-family="ui-sans-serif,system-ui" font-size="11">active</text>
+  <line x1="28" y1="262" x2="586" y2="262" stroke="#1e2530"/>
+  <text x="48" y="290" fill="#8b949e" font-family="ui-monospace,monospace" font-size="12">#4124</text>
+  <text x="120" y="290" fill="#e6edf3" font-family="ui-sans-serif,system-ui" font-size="13">Record #4124 — echo</text>
+  <rect x="480" y="276" width="56" height="20" rx="6" fill="#14b8a6" fill-opacity="0.16"/>
+  <text x="492" y="290" fill="#5eead4" font-family="ui-sans-serif,system-ui" font-size="11">ready</text>
+</svg>

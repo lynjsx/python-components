@@ -1,0 +1,88 @@
+{
+    "schema": "lyn-registry/v1",
+    "language": "python",
+    "repository": "lynjsx/python-components",
+    "components": [
+        {
+            "name": "DataTable",
+            "version": "1.0.0",
+            "category": "Data",
+            "author": "Lyn Framework",
+            "website": "https://github.com/lynjsx",
+            "contributedAt": "2026-12-16",
+            "description": "Advanced data table with live search, column sorting, row selection, per-page selector, and pagination.",
+            "tags": [
+                "table",
+                "list",
+                "sort",
+                "search",
+                "pagination"
+            ],
+            "file": "components/Data/DataTable/component/DataTable.lynpy",
+            "demo": "components/Data/DataTable/demo/Demo.lynpy",
+            "docs": "components/Data/DataTable/docs/README.md",
+            "faq": "components/Data/DataTable/faq/FAQ.md",
+            "image": "components/Data/DataTable/preview/preview.svg"
+        },
+        {
+            "name": "VirtualList",
+            "version": "1.0.0",
+            "category": "Data",
+            "author": "Lyn Framework",
+            "website": "https://github.com/lynjsx",
+            "contributedAt": "2026-12-16",
+            "description": "High-performance virtualized list rendering only visible rows (+ overscan) for 10,000+ items.",
+            "tags": [
+                "virtual",
+                "list",
+                "performance",
+                "scroll"
+            ],
+            "file": "components/Data/VirtualList/component/VirtualList.lynpy",
+            "demo": "components/Data/VirtualList/demo/Demo.lynpy",
+            "docs": "components/Data/VirtualList/docs/README.md",
+            "faq": "components/Data/VirtualList/faq/FAQ.md",
+            "image": "components/Data/VirtualList/preview/preview.svg"
+        },
+        {
+            "name": "Pagination",
+            "version": "1.0.0",
+            "category": "Navigation",
+            "author": "Lyn Framework",
+            "website": "https://github.com/lynjsx",
+            "contributedAt": "2026-12-16",
+            "description": "Windowed page navigation bar with ellipsis, Prev/Next, and item range summary.",
+            "tags": [
+                "pagination",
+                "navigation",
+                "ssr",
+                "spa"
+            ],
+            "file": "components/Navigation/Pagination/component/Pagination.lynpy",
+            "demo": "components/Navigation/Pagination/demo/Demo.lynpy",
+            "docs": "components/Navigation/Pagination/docs/README.md",
+            "faq": "components/Navigation/Pagination/faq/FAQ.md",
+            "image": "components/Navigation/Pagination/preview/preview.svg"
+        },
+        {
+            "name": "CrudPanel",
+            "version": "1.0.0",
+            "category": "CRUD",
+            "author": "Lyn Framework",
+            "website": "https://github.com/lynjsx",
+            "contributedAt": "2026-12-16",
+            "description": "Interactive CRUD panel with search, pagination, inline Create/Edit form with validation, and Delete.",
+            "tags": [
+                "crud",
+                "table",
+                "form",
+                "admin"
+            ],
+            "file": "components/CRUD/CrudPanel/component/CrudPanel.lynpy",
+            "demo": "components/CRUD/CrudPanel/demo/Demo.lynpy",
+            "docs": "components/CRUD/CrudPanel/docs/README.md",
+            "faq": "components/CRUD/CrudPanel/faq/FAQ.md",
+            "image": "components/CRUD/CrudPanel/preview/preview.svg"
+        }
+    ]
+}
